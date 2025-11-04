@@ -1,0 +1,55 @@
+body {
+    user-select: none;
+}
+
+html,
+body {
+    overflow: hidden;
+    margin: 0px;
+    user-select: none;
+    width: 100%;
+    height: 100%;
+}
+
+#screen {
+  position: relative;
+  width: 900px;
+  height: 1600px;
+  background: black;
+  color: white;
+  justify-content: center;
+  align-items: center;
+}
+
+#script {
+    position: absolute;
+    top: 15%;
+    align-items: center;
+    width: 100%;
+    font-size: 25px;
+    color: white;
+}
+
+#how {
+    position: absolute;
+    top: 45%;
+    align-items: center;
+    width: 100%;
+    font-size: 25px;
+    color: white;
+}
+
+#gomain {
+    position: absolute;
+    top: 69%;
+    text-align: center;
+    background-color: blue;
+    width: 130px;
+    height: 75px;
+    color: white;
+    font-size: 25px;
+    line-height: 75px;
+    border-radius: 15px;
+    align-items: center;
+    left: 34%;
+}

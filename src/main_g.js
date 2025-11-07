@@ -25,8 +25,8 @@ start.addEventListener("touchend", () => {
     if (time <= 0) location.href = "win.html"
   }, 1000)
 
-  shadow.style.left = Math.random() * 400 + "px"
-  shadow.style.top = Math.random() * 750 + "px"
+  shadow.style.left = Math.random() * 200 + "px"
+  shadow.style.top = Math.random() * 400 + "px"
 
   const startShadowTimer = () => {
     if (shadowTimeout) clearTimeout(shadowTimeout)
@@ -40,8 +40,8 @@ start.addEventListener("touchend", () => {
     if (!dragging) return
     const t = e.touches[0]
     const rect = screen.getBoundingClientRect()
-    chara.style.left = t.clientX - rect.left - 25 + "px"
-    chara.style.top = t.clientY - rect.top - 25 + "px"
+    chara.style.left = t.clientX - rect.left - 75 + "px"
+    chara.style.top = t.clientY - rect.top - 75 + "px"
 
     const dx = Math.abs(chara.offsetLeft - shadow.offsetLeft)
     const dy = Math.abs(chara.offsetTop - shadow.offsetTop)

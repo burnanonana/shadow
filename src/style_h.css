@@ -1,5 +1,6 @@
 body {
     user-select: none;
+    font-family: "Nanum Myeongjo", serif;
 }
 
 html,
@@ -9,6 +10,7 @@ body {
     user-select: none;
     width: 100%;
     height: 100%;
+    font-family: "Nanum Myeongjo", serif;
 }
 
 #screen {
@@ -44,12 +46,27 @@ body {
     top: 69%;
     text-align: center;
     background-color: blue;
-    width: 130px;
+    width: 200px;
     height: 75px;
     color: white;
     font-size: 25px;
     line-height: 75px;
     border-radius: 15px;
     align-items: center;
-    left: 34%;
+    left: 25%;
+}
+
+#image1 {
+    position: absolute;
+    width: 250px;
+    top: 78%;
+    left: 60%;
+}
+
+#dot {
+    position: absolute;
+    top: 82%;
+    color: white;
+    left: 55%;
+    font-size: 45px;
 }
